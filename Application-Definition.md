@@ -1,1 +1,1 @@
-application definition goes here
+Vendor Maintenance is a project raised by the Open Project Community, the project is developed using MS Visual Studio 2012 (C# accessing to the SQL Database Server Express). 
